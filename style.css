@@ -1,0 +1,22 @@
+/* style.css */
+/* Custom styles complementing Tailwind utilities */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Accessible focus outlines for keyboard users */
+:focus-visible {
+  outline: 2px solid #2563eb; /* Tailwind blue-600 */
+  outline-offset: 2px;
+}
+
+/* Improve figure captions */
+figcaption {
+  font-style: italic;
+}
+
+/* Optional: nicer transitions between light/dark */
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
